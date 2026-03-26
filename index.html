@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Meda Anvith Reddy portfolio featuring projects, skills, certifications, education, and contact details."
+    />
+    <title>Meda Anvith Reddy | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js" defer></script>
+  </head>
+  <body data-theme="dark">
+    <div id="tsparticles" class="particle-canvas" aria-hidden="true"></div>
+    <div class="shape-layer" id="shape-layer" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner container">
+        <button
+          class="mobile-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#certificates">Certificates</a>
+          <a class="nav-link" href="#achievements">Achievements</a>
+          <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link" href="#resume">Resume</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="icon-button theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+            title="Switch theme"
+          >
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">&#9728;</span>
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">&#9790;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content reveal">
+          <p class="hero-greeting">Hi, I&apos;m</p>
+          <h1>Meda Anvith Reddy</h1>
+          <p class="hero-tagline">
+            <span class="tagline-star">&#10023;</span>
+            Aspiring Software Developer building practical analytics and software solutions
+            <span class="tagline-star">&#10023;</span>
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#projects">
+              View Projects
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="secondary-button" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>About Me</h2>
+            <div class="heading-line"></div>
+            <p>
+              Computer Science student building practical dashboards, software solutions, and data-driven projects.
+            </p>
+          </div>
+
+          <div class="about-layout reveal">
+            <div class="profile-photo-card">
+              <img class="profile-photo" src="./assets/images/profile.jpeg" alt="Portrait of Meda Anvith Reddy" />
+            </div>
+
+            <article class="about-copy">
+              <p>
+                I&apos;m Meda Anvith Reddy, a Computer Science and Engineering student at Lovely Professional University with strong interest in software development, analytics, and real-world problem-solving.
+              </p>
+              <p>
+                My current work includes Python, C, C++, Java, HTML, CSS, Power BI, and data-focused tools such as NumPy, Pandas, and Matplotlib. I enjoy building projects that turn raw data and ideas into clear, useful outcomes.
+              </p>
+              <p>
+                I&apos;m focused on growing into a reliable software engineer by combining technical fundamentals, hands-on project experience, and strong communication and collaboration skills.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Skills &amp; Technologies</h2>
+            <div class="heading-line"></div>
+            <p>Technologies, tools, and fundamentals I use to learn, analyze, and build projects.</p>
+          </div>
+
+          <div class="skills-badges reveal" aria-label="Skills and technologies">
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/python.png" alt="Python icon" />
+              <span>Python</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">C</span>
+              <span>C</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/c++.png" alt="C++ icon" />
+              <span>C++</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/java.png" alt="Java icon" />
+              <span>Java</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">NP</span>
+              <span>NumPy</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">PD</span>
+              <span>Pandas</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">MT</span>
+              <span>Matplotlib</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/html.png" alt="HTML icon" />
+              <span>HTML</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/css.png" alt="CSS icon" />
+              <span>CSS</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">BI</span>
+              <span>Power BI</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">XL</span>
+              <span>Excel</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">VS</span>
+              <span>VS Code</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">ID</span>
+              <span>IDLE</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">OS</span>
+              <span>Operating Systems</span>
+            </article>
+            <article class="skill-badge">
+              <span class="skill-badge-fallback" aria-hidden="true">CN</span>
+              <span>Computer Networks</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Projects</h2>
+            <div class="heading-line"></div>
+            <p>Selected work that reflects analytics thinking, structured development, and practical problem-solving.</p>
+          </div>
+
+          <div class="projects-grid reveal two-projects-grid">
+            <article class="project-card large-card">
+              <div class="project-thumb thumb-nlp">
+                <div class="thumb-badge">Dashboard</div>
+                <div class="thumb-title">Zomato Dashboard</div>
+              </div>
+              <div class="project-body">
+                <h3>Zomato Dashboard</h3>
+                <p>
+                  Built a dashboard-focused project to analyze restaurant and delivery insights, helping users understand trends, patterns, and business performance more clearly.
+                </p>
+                <div class="tag-list">
+                  <span>Power BI</span>
+                  <span>Excel</span>
+                  <span>Dashboarding</span>
+                  <span>Data Analysis</span>
+                </div>
+                <a href="https://github.com/KalagotlaSrinu/Zomato-dashboard" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card large-card">
+              <div class="project-thumb thumb-water">
+                <div class="thumb-badge">ML</div>
+                <div class="thumb-title">EV Range Prediction</div>
+              </div>
+              <div class="project-body">
+                <h3>Electric Vehicle Range Prediction</h3>
+                <p>
+                  Developed a prediction-focused project to estimate electric vehicle range using data-driven methods, supporting clearer insights into vehicle performance and battery behavior.
+                </p>
+                <div class="tag-list">
+                  <span>Python</span>
+                  <span>Machine Learning</span>
+                  <span>Data Analysis</span>
+                  <span>Prediction</span>
+                </div>
+                <a href="https://github.com/DasiMahesh/Electric-Vehicle-Range-Prediction" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="certificates">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Certificates</h2>
+            <div class="heading-line"></div>
+            <p>Certifications and course completions that reflect continuous learning and technical growth.</p>
+          </div>
+
+          <div class="certificate-grid reveal">
+            <a class="certificate-card" href="https://drive.google.com/file/d/1lU6O5jbrfg5qcdJJZbQ7k_eFfEM7TrUg/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+              <div class="certificate-preview-pdf">
+                <span class="certificate-file-badge">CERT</span>
+                <strong>Web Hackathon</strong>
+                <p>Open full certificate</p>
+              </div>
+              <div class="certificate-card-body">
+                <h3>Web Hackathon</h3>
+                <p>Issued by: Code of Duty</p>
+                <p class="certificate-subtitle">Hackathon participation and practical web development exposure</p>
+                <span class="certificate-link-cta">View Certificate</span>
+              </div>
+            </a>
+
+            <a class="certificate-card" href="https://drive.google.com/file/d/11K_kPnKroP-BCGCBiXF24-vYffmUa1tD/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+              <div class="certificate-preview-pdf">
+                <span class="certificate-file-badge">CERT</span>
+                <strong>Computer Communications</strong>
+                <p>Open full certificate</p>
+              </div>
+              <div class="certificate-card-body">
+                <h3>Computer Communications</h3>
+                <p>Issued by: Coursera</p>
+                <p class="certificate-subtitle">Course completion in communication concepts relevant to computing systems</p>
+                <span class="certificate-link-cta">View Certificate</span>
+              </div>
+            </a>
+
+            <a class="certificate-card" href="https://drive.google.com/file/d/1AhOJ61MeutK7gFJwgNRTHJkU4_Bf0Zz2/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+              <div class="certificate-preview-pdf">
+                <span class="certificate-file-badge">CERT</span>
+                <strong>ChatGPT Generative AI</strong>
+                <p>Open full certificate</p>
+              </div>
+              <div class="certificate-card-body">
+                <h3>ChatGPT Generative AI</h3>
+                <p>Issued by: Infosys Springboard</p>
+                <p class="certificate-subtitle">Certification in generative AI concepts and applied learning</p>
+                <span class="certificate-link-cta">View Certificate</span>
+              </div>
+            </a>
+
+            <a class="certificate-card" href="https://drive.google.com/file/d/1hg9SyLXEO2kibCir8wbOLY-QuvncgkSf/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+              <div class="certificate-preview-pdf">
+                <span class="certificate-file-badge">CERT</span>
+                <strong>Cloud Computing</strong>
+                <p>Open full certificate</p>
+              </div>
+              <div class="certificate-card-body">
+                <h3>Cloud Computing</h3>
+                <p>Issued by: NPTEL</p>
+                <p class="certificate-subtitle">Course completion in cloud computing fundamentals</p>
+                <span class="certificate-link-cta">View Certificate</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="achievements">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Achievements</h2>
+            <div class="heading-line"></div>
+            <p>Highlights that reflect learning consistency, initiative, and academic progress.</p>
+          </div>
+
+          <div class="achievement-grid reveal">
+            <article class="achievement-card">
+              <div class="achievement-icon" aria-hidden="true">LPU</div>
+              <h3>Summer Training at Lovely Professional University</h3>
+              <p>Completed structured summer training focused on project building and applied problem solving.</p>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon" aria-hidden="true">93.9%</div>
+              <h3>Strong Intermediate Performance</h3>
+              <p>Secured 93.9% in intermediate education, demonstrating strong academic consistency and preparation.</p>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon" aria-hidden="true">98%</div>
+              <h3>Excellent School Performance</h3>
+              <p>Achieved 98% in matriculation, reflecting discipline, focus, and a strong academic foundation.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="education">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Education</h2>
+            <div class="heading-line"></div>
+            <p>My academic background across engineering, intermediate, and school education.</p>
+          </div>
+
+          <div class="education-timeline reveal">
+            <article class="education-card">
+              <div class="education-marker" aria-hidden="true"></div>
+              <div class="education-content">
+                <div class="education-topline">
+                  <span class="education-range">Since Aug 2023</span>
+                  <span class="education-type">B.Tech</span>
+                </div>
+                <h3>Bachelor of Technology in Computer Science and Engineering</h3>
+                <h4>Lovely Professional University, Phagwara, India</h4>
+                <p class="education-score">CGPA: Add CGPA here</p>
+                <p>
+                  Pursuing Computer Science and Engineering with focus on programming, analytics, software development, and practical project-based learning.
+                </p>
+              </div>
+            </article>
+
+            <article class="education-card">
+              <div class="education-marker" aria-hidden="true"></div>
+              <div class="education-content">
+                <div class="education-topline">
+                  <span class="education-range">Apr 2021 - Mar 2023</span>
+                  <span class="education-type">Intermediate</span>
+                </div>
+                <h3>Intermediate</h3>
+                <h4>Narayana Junior College, Hyderabad, Telangana</h4>
+                <p class="education-score">Percentage: 93.9%</p>
+                <p>
+                  Completed intermediate education with strong academic performance and a solid foundation for higher studies in Computer Science.
+                </p>
+              </div>
+            </article>
+
+            <article class="education-card">
+              <div class="education-marker" aria-hidden="true"></div>
+              <div class="education-content">
+                <div class="education-topline">
+                  <span class="education-range">Apr 2020 - Mar 2021</span>
+                  <span class="education-type">Matriculation</span>
+                </div>
+                <h3>Matriculation</h3>
+                <h4>Alphores High School, Karimnagar, Telangana</h4>
+                <p class="education-score">Percentage: 98%</p>
+                <p>
+                  Built strong academic fundamentals, discipline, and confidence that later supported my transition into engineering studies.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section resume-section" id="resume">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Resume</h2>
+            <div class="heading-line"></div>
+            <p>
+              Download the latest PDF version of my resume for a complete overview of my education, skills, and project work.
+            </p>
+          </div>
+
+          <div class="resume-cta reveal">
+            <a class="primary-button resume-button" href="./assets/resume/cv.pdf" download>
+              <span aria-hidden="true">&#10515;</span>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="contact">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Contact Me</h2>
+            <div class="heading-line"></div>
+            <p>Feel free to reach out for internships, collaboration, or professional opportunities.</p>
+          </div>
+
+          <div class="contact-layout reveal">
+            <form class="contact-form">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your Name" />
+
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="your.email@example.com"
+              />
+
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Your message..."
+              ></textarea>
+
+              <button class="primary-button submit-button" type="submit">
+                Send Message
+              </button>
+            </form>
+
+            <aside class="contact-info">
+              <h3>Contact Information</h3>
+              <p>
+                You can connect with me directly through email or my professional profiles below.
+              </p>
+
+              <div class="contact-item">
+                <div class="contact-icon">@</div>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:manvithredde@gmail.com">manvithredde@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">GH</div>
+                <div>
+                  <strong>GitHub</strong>
+                  <a href="https://github.com/annvithredde1729" target="_blank" rel="noopener noreferrer">
+                    github.com/annvithredde1729
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">LI</div>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <a href="https://www.linkedin.com/in/anvith-reddy-meda/" target="_blank" rel="noopener noreferrer">
+                    linkedin.com/in/anvith-reddy-meda/
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">+91</div>
+                <div>
+                  <strong>Mobile</strong>
+                  <a href="tel:+919100250453">+91-9100250453</a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; 2026 Meda Anvith Reddy. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://github.com/annvithredde1729" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/anvith-reddy-meda/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:manvithredde@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>
+
